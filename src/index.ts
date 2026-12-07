@@ -1,3 +1,3 @@
-export * from "./network-quality";
-export * from "./register-sw";
-export * from "./gps-pin";
+export * from "./network-quality.js";
+export * from "./register-sw.js";
+export * from "./gps-pin.js";
